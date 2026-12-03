@@ -4,7 +4,7 @@ Mirage affiche l'écran d'un PC Windows sur un téléphone ou sur un autre PC, a
 
 **Télécharger** : prenez `Mirage-Setup` dans la dernière version publiée, à droite (« Releases »), et lancez-le sur chaque PC.
 
-- **Par Internet, comme AnyDesk** : rien à régler sur la box, pas de compte. La personne à distance installe Mirage et donne son identifiant (9 chiffres affichés dans sa fenêtre) et un code généré pour une fois.
+- **Par Internet** : rien à régler sur la box, pas de compte. La personne à distance installe Mirage et donne son identifiant (9 chiffres affichés dans sa fenêtre) et un code généré pour une fois.
 - Depuis un autre PC : son identifiant, puis le code ou son mot de passe. Avec le mot de passe, l'accès peut être gardé : ensuite un clic suffit, sans personne devant. Les PC et téléphones joints restent dans les connexions récentes.
 - Depuis un iPhone, un Android ou un Mac : ouvrez **[www.mario-teck.fr/mirage](https://www.mario-teck.fr/mirage)**, tapez l'identifiant et le code. Ou, devant le PC, visez le code « Partout » avec l'appareil photo. Rien à installer, tout passe par le navigateur.
 - Chaque appareil enregistré a son propre accès : il se retire seul, sans toucher aux autres.
