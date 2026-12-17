@@ -7,7 +7,7 @@ Mirage, c'est le contrôle à distance dans tous les sens : un PC depuis un autr
 - **Par Internet** : rien à régler sur la box, pas de compte. La personne à distance installe Mirage et donne son identifiant (9 chiffres affichés dans sa fenêtre) et un code généré pour une fois.
 - Depuis un autre PC : son identifiant, puis le code ou son mot de passe. Avec le mot de passe, l'accès peut être gardé : ensuite un clic suffit, sans personne devant. Les PC et téléphones joints restent dans les connexions récentes.
 - Depuis un iPhone, un Android ou un Mac : ouvrez **[www.mario-teck.fr/mirage](https://www.mario-teck.fr/mirage)**, tapez l'identifiant et un code, ou le mot de passe du PC. Sur iPhone, la page s'installe comme une appli (Partager › « Sur l'écran d'accueil ») et garde les connexions récentes.
-- **Appli Android** (bientôt sur le Play Store) : contrôler un PC ou un autre téléphone, ou laisser une personne de confiance contrôler ce téléphone, avec son accord et un code qui change à chaque fois. Un iPhone ne peut pas être contrôlé : Apple ne le permet à aucune appli.
+- **Appli Android** ([sur le Play Store](https://play.google.com/store/apps/details?id=fr.marioteck.mirage)) : contrôler un PC ou un autre téléphone, ou laisser une personne de confiance contrôler ce téléphone, avec son accord et un code qui change à chaque fois. Un iPhone ne peut pas être contrôlé : Apple ne le permet à aucune appli.
 - Chaque appareil enregistré a son propre accès : il se retire seul, sans toucher aux autres.
 - Fichiers dans les deux sens, y compris en les lâchant sur l'image depuis un PC. Le dossier où ils arrivent se choisit.
 - Mirage se lance avec Windows, reste près de l'horloge et se met à jour tout seul.
